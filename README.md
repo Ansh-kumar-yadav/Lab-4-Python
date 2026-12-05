@@ -1,1 +1,41 @@
-# Lab-4-Python
+
+# FPL19: NumPy Array Analyzer
+
+## Sample 1
+
+Input:
+5
+10 20 30 40 50
+
+Output:
+Maximum: 50
+Minimum: 10
+Mean: 30.00
+Elements at odd indices: [20 40]
+Array after adding 5: [15 25 35 45 55]
+
+## Sample 2
+
+Input:
+6
+-5 0 10 -2 8 4
+
+Output:
+Maximum: 10
+Minimum: -5
+Mean: 2.50
+Elements at odd indices: [ 0 -2  4]
+Array after adding 5: [ 0  5 15  3 13  9]
+
+## Sample 3
+
+Input:
+4
+2 4 6 8
+
+Output:
+Maximum: 8
+Minimum: 2
+Mean: 5.00
+Elements at odd indices: [4 8]
+Array after adding 5: [ 7  9 11 13]
