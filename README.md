@@ -83,9 +83,48 @@ Rahul 80 95
 
 Output:
 Name  Marks  Attendance
+
+# Question 3: FPL21 - Missing-Value Cleaning and Group Summary
+
+5
+A 10
+A NA
+B 20
+B 30
+A 20
 Ansh  90     95
 Aman  80     85
 Rahul 80     95
 Ravi  80     90
 Total Eligible Students: 4
+
+Missing values filled: 1
+Category Averages:
+A: 15.00
+B: 25.00
+
+4
+Fruit 10
+Fruit 20
+Veg 30
+Veg 40
+
+Missing values filled: 0
+Category Averages:
+Fruit: 15.00
+Veg: 35.00
+
+6
+B 10
+A 20
+B NA
+A NA
+C 30
+C 60
+
+Missing values filled: 2
+Category Averages:
+A: 20.00
+B: 10.00
+C: 45.00
 
