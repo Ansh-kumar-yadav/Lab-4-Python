@@ -39,3 +39,53 @@ Minimum: 2
 Mean: 5.00
 Elements at odd indices: [4 8]
 Array after adding 5: [ 7  9 11 13]
+
+
+
+
+# Question 2: FPL20 - Pandas Filtering and Sorting
+
+## Sample 1: Eligible Students
+
+Input:
+4
+Ansh 85 90
+Rahul 55 80
+Aman 70 85
+Ravi 90 70
+
+Output:
+Name  Marks  Attendance
+Ansh  85     90
+Aman  70     85
+Total Eligible Students: 2
+
+## Sample 2: No Eligible Students
+
+Input:
+3
+Aman 50 80
+Rahul 55 60
+Ravi 40 70
+
+Output:
+No Eligible Students
+Total Eligible Students: 0
+
+## Sample 3: Tied Marks
+
+Input:
+4
+Ravi 80 90
+Aman 80 85
+Ansh 90 95
+Rahul 80 95
+
+Output:
+Name  Marks  Attendance
+Ansh  90     95
+Aman  80     85
+Rahul 80     95
+Ravi  80     90
+Total Eligible Students: 4
+
