@@ -122,6 +122,53 @@ A NA
 C 30
 C 60
 
+
+
+# Question 4: FPL22 - Sales Visualization with Matplotlib and Seaborn
+
+## Sample 1: Normal Sales
+
+Input:
+4
+Jan 100
+Feb 200
+Mar 150
+Apr 300
+
+Output:
+Total Sales: 750.00
+Highest Sales Label: Apr
+Highest Sales Value: 300.00
+
+## Sample 2: Equal Highest Sales
+
+Input:
+4
+A 100
+B 200
+C 200
+D 150
+
+Output:
+Total Sales: 650.00
+Highest Sales Label: B
+Highest Sales Value: 200.00
+
+## Sample 3: Zero Sales
+
+Input:
+3
+Pen 0
+Book 50
+Bag 100
+
+Output:
+Total Sales: 150.00
+Highest Sales Label: Bag
+Highest Sales Value: 100.00
+
+Charts generated using Sample 1.
+
 Missing values filled: 2
 Category Averages:
 A: 20.00
