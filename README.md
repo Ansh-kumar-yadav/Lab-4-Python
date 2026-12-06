@@ -175,3 +175,62 @@ A: 20.00
 B: 10.00
 C: 45.00
 
+
+# Question 5: FPL23 - Student Performance Analytics
+
+## Sample 1: Topper Tie
+
+Input:
+3
+A 80 90 70 90
+B 90 80 70 85
+C 50 60 70 80
+
+Output:
+Student Averages:
+A: 80.00
+B: 80.00
+C: 60.00
+Class Average: 73.33
+Topper: A
+Highest Average: 80.00
+Students Passed: 3
+Failed Students: None
+
+## Sample 2: Attendance Failure
+
+Input:
+3
+Riya 80 80 80 74
+Aman 60 70 80 90
+Neha 30 80 90 95
+
+Output:
+Student Averages:
+Riya: 80.00
+Aman: 70.00
+Neha: 66.67
+Class Average: 72.22
+Topper: Riya
+Highest Average: 80.00
+Students Passed: 1
+Failed Students: Riya, Neha
+
+## Sample 3: All Students Pass
+
+Input:
+2
+Dev 40 40 40 75
+Mia 100 90 80 100
+
+Output:
+Student Averages:
+Dev: 40.00
+Mia: 90.00
+Class Average: 65.00
+Topper: Mia
+Highest Average: 90.00
+Students Passed: 2
+Failed Students: None
+
+
