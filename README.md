@@ -228,6 +228,62 @@ Student Averages:
 Dev: 40.00
 Mia: 90.00
 Class Average: 65.00
+
+
+
+# Question 6: FPL24 - Sales Data Analysis and Category Report
+
+## Sample 1: Repeated Products and Tied Revenue
+
+Input:
+5
+Pen Stationery 2 10
+Book Education 1 30
+Pen Stationery 1 10
+Book Education 1 0
+Pencil Stationery 2 5
+
+Output:
+Total Revenue: 70.00
+Top Product: Book
+Highest Product Revenue: 30.00
+Category-wise Revenue:
+Education: 30.00
+Stationery: 40.00
+Files created successfully!
+
+## Sample 2: Normal Sales
+
+Input:
+3
+Laptop Electronics 2 500
+Mouse Electronics 3 20
+Chair Furniture 1 100
+
+Output:
+Total Revenue: 1160.00
+Top Product: Laptop
+Highest Product Revenue: 1000.00
+Category-wise Revenue:
+Electronics: 1060.00
+Furniture: 100.00
+Files created successfully!
+
+## Sample 3: Zero Revenue
+
+Input:
+2
+Tea Grocery 5 0
+Coffee Grocery 2 0
+
+Output:
+Total Revenue: 0.00
+Top Product: Coffee
+Highest Product Revenue: 0.00
+Category-wise Revenue:
+Grocery: 0.00
+Files created successfully!
+
 Topper: Mia
 Highest Average: 90.00
 Students Passed: 2
